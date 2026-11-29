@@ -2,7 +2,7 @@ name: Follow Approved Users - Schedule Check
 
 on:
   schedule:
-    - cron: "15 16 * * *"
+    - cron: "0 19 * * *"
   workflow_dispatch:
 
 permissions:

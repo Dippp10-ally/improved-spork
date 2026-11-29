@@ -21,16 +21,28 @@ jobs:
     timeout-minutes: 30
 
     steps:
+      # =====================================
+      # CHECKOUT
+      # =====================================
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
 
+      # =====================================
+      # PYTHON
+      # =====================================
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      # =====================================
+      # VALIDATE APPROVED FILES
+      # =====================================
 
       - name: Validate approved-user files
         run: |
@@ -42,26 +54,57 @@ jobs:
               for i in range(1, 14)
           ]
 
-          missing = [str(f) for f in files if not f.is_file()]
+          missing = [
+              str(file)
+              for file in files
+              if not file.is_file()
+          ]
 
           if missing:
               raise SystemExit(
-                  "Missing approved-user files: "
-                  + ", ".join(missing)
+                  "Missing files: " + ", ".join(missing)
               )
 
-          print("All 13 approved-user files are present.")
+          print("All 13 approved-user files exist.")
 
           for file in files:
-              print(f"{file}: {file.stat().st_size} bytes")
+              print(
+                  f"{file}: "
+                  f"{sum(1 for _ in file.open(encoding='utf-8'))} lines"
+              )
           PY
+
+      # =====================================
+      # FOLLOWING STATUS / APPROVED AUDIT
+      # =====================================
+
+      - name: Validate approved-user tracking script
+        env:
+          FOLLOW_TOKEN: ${{ secrets.FOLLOW_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+
+          if not os.getenv("FOLLOW_TOKEN"):
+              raise SystemExit("FOLLOW_TOKEN is missing.")
+
+          print("FOLLOW_TOKEN is configured.")
+          PY
+
+      # =====================================
+      # TRACK FOLLOWING LIST
+      # =====================================
 
       - name: Track following list
         if: always()
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FOLLOW_TOKEN: ${{ secrets.FOLLOW_TOKEN }}
         run: |
           python track_followers.py
+
+      # =====================================
+      # COMMIT REPORTS AND PROGRESS
+      # =====================================
 
       - name: Commit progress and reports
         if: always()

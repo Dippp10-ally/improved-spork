@@ -1,11 +1,8 @@
-
-name: Follow Approved Users
+name: Follow Approved Users - Schedule Check
 
 on:
   schedule:
-    # Daily at 8:15 PM Oman time (UTC+4)
     - cron: "15 16 * * *"
-
   workflow_dispatch:
 
 permissions:
@@ -16,117 +13,60 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  follow-users:
+  scheduled-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
 
     steps:
-      # =====================================
-      # CHECKOUT
-      # =====================================
-
-      - name: Checkout repository
+      - name: Checkout main
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
-
-      # =====================================
-      # PYTHON
-      # =====================================
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      # =====================================
-      # VALIDATE APPROVED FILES
-      # =====================================
-
-      - name: Validate approved-user files
+      - name: Verify trigger
         run: |
-          python - <<'PY'
-          from pathlib import Path
+          echo "Event: ${{ github.event_name }}"
+          echo "UTC time: $(date -u)"
+          echo "Oman time:"
+          TZ=Asia/Muscat date
 
-          files = [
-              Path(f"approved_users_part_{i}.txt")
-              for i in range(1, 14)
-          ]
-
-          missing = [
-              str(file)
-              for file in files
-              if not file.is_file()
-          ]
-
-          if missing:
-              raise SystemExit(
-                  "Missing files: " + ", ".join(missing)
-              )
-
-          print("All 13 approved-user files exist.")
-
-          for file in files:
-              print(
-                  f"{file}: "
-                  f"{sum(1 for _ in file.open(encoding='utf-8'))} lines"
-              )
-          PY
-
-      # =====================================
-      # FOLLOWING STATUS / APPROVED AUDIT
-      # =====================================
-
-      - name: Validate approved-user tracking script
+      - name: Verify token
         env:
           FOLLOW_TOKEN: ${{ secrets.FOLLOW_TOKEN }}
         run: |
-          python - <<'PY'
-          import os
+          if [ -z "$FOLLOW_TOKEN" ]; then
+            echo "ERROR: FOLLOW_TOKEN is missing"
+            exit 1
+          fi
+          echo "FOLLOW_TOKEN is configured"
 
-          if not os.getenv("FOLLOW_TOKEN"):
-              raise SystemExit("FOLLOW_TOKEN is missing.")
-
-          print("FOLLOW_TOKEN is configured.")
-          PY
-
-      # =====================================
-      # TRACK FOLLOWING LIST
-      # =====================================
-
-      - name: Track following list
-        if: always()
-        env:
-          FOLLOW_TOKEN: ${{ secrets.FOLLOW_TOKEN }}
+      - name: Verify approved user files
         run: |
-          python track_followers.py
-
-      # =====================================
-      # COMMIT REPORTS AND PROGRESS
-      # =====================================
-
-      - name: Commit progress and reports
-        if: always()
-        run: |
-          git config user.name "Dippp10-ally"
-          git config user.email "dipikabarkat@gmail.com"
-
-          for file in \
-            approved_following_progress.json \
-            follow_report.md \
-            following_progress.json \
-            following_history.json \
-            following_report.md
-          do
+          for i in $(seq 1 13); do
+            file="approved_users_part_${i}.txt"
             if [ -f "$file" ]; then
-              git add "$file"
+              echo "$file exists"
+            else
+              echo "WARNING: $file is missing"
             fi
           done
 
-          if git diff --cached --quiet; then
-            echo "No report or progress changes to commit."
-          else
-            git commit -m "Update following progress and reports"
-            git push origin HEAD:main
-          fi
+      - name: Verify saved progress
+        run: |
+          for file in \
+            approved_following_progress.json \
+            follower_progress.json \
+            follower_history.json
+          do
+            if [ -f "$file" ]; then
+              echo "Found: $file"
+            else
+              echo "Not created yet: $file"
+            fi
+          done

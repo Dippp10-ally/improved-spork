@@ -1,4 +1,5 @@
-name: Follow Approved Users - Schedule Check
+
+name: Follow Approved Users
 
 on:
   schedule:
@@ -13,16 +14,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scheduled-check:
+  follow-users:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,14 +52,21 @@ jobs:
         run: |
           for i in $(seq 1 13); do
             file="approved_users_part_${i}.txt"
-            if [ -f "$file" ]; then
-              echo "$file exists"
-            else
-              echo "WARNING: $file is missing"
+            if [ ! -s "$file" ]; then
+              echo "ERROR: $file is missing or empty"
+              exit 1
             fi
+            echo "$file verified"
           done
 
-      - name: Verify saved progress
+      - name: Verify tracker script
+        run: |
+          if [ ! -f track_followers.py ]; then
+            echo "ERROR: track_followers.py is missing"
+            exit 1
+          fi
+
+      - name: Show saved progress
         run: |
           for file in \
             approved_following_progress.json \
@@ -70,3 +79,24 @@ jobs:
               echo "Not created yet: $file"
             fi
           done
+
+      - name: Run follower tracker
+        env:
+          FOLLOW_TOKEN: ${{ secrets.FOLLOW_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python track_followers.py
+
+      - name: Commit updated progress and reports
+        run: |
+          git config user.name "Dippp10-ally"
+          git config user.email "dipikabarkat@gmail.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No files changed. Nothing to commit."
+          else
+            git commit -m "Update follower progress and reports"
+            git push origin HEAD:main
+          fi

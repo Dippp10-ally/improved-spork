@@ -1,25 +1,23 @@
 
 import json
 import os
+import time
 import urllib.request
 import urllib.error
 
-from datetime import datetime, timezone
 from pathlib import Path
+from datetime import datetime, timezone
 
 USERNAME = "Dippp10-ally"
 API = "https://api.github.com"
+
 TOKEN = os.getenv("FOLLOW_TOKEN")
 
-PER_PAGE = 100
-MAX_PAGES_PER_RUN = 1
-
-PROGRESS_PATH = Path("following_progress.json")
+MAX_USERS_PER_RUN = 100
+TOTAL_PARTS = 13
+PROGRESS_PATH = Path("approved_following_progress.json")
 HISTORY_PATH = Path("following_history.json")
-REPORT_PATH = Path("following_report.md")
-
-if not TOKEN:
-    raise SystemExit("FOLLOW_TOKEN is missing.")
+REPORT_PATH = Path("follow_report.md")
 
 HEADERS = {
     "Accept": "application/vnd.github+json",
@@ -28,131 +26,226 @@ HEADERS = {
     "X-GitHub-Api-Version": "2022-11-28",
 }
 
+if not TOKEN:
+    raise SystemExit("FOLLOW_TOKEN is missing.")
 
-def get_json(url):
+
+def api_request(url, method="GET"):
     request = urllib.request.Request(
         url,
-        headers=HEADERS
+        headers=HEADERS,
+        method=method
     )
 
     try:
-        with urllib.request.urlopen(
-            request,
-            timeout=30
-        ) as response:
-
-            return json.loads(
-                response.read().decode("utf-8")
-            )
+        with urllib.request.urlopen(request, timeout=30) as response:
+            if response.status == 204:
+                return None
+            data = response.read()
+            return json.loads(data.decode("utf-8")) if data else None
 
     except urllib.error.HTTPError as error:
+        body = error.read().decode("utf-8", errors="replace")
         raise RuntimeError(
-            f"GitHub API error {error.code}: "
-            f"{error.read().decode('utf-8', errors='replace')}"
+            f"GitHub API error {error.code}: {body}"
         ) from error
 
 
-def load_progress():
-    if PROGRESS_PATH.exists():
-        progress = json.loads(
-            PROGRESS_PATH.read_text(encoding="utf-8")
-        )
+def load_json(path, default):
+    if not path.exists():
+        return default
 
-        return {
-            "next_page": max(
-                1, int(progress.get("next_page", 1))
-            ),
-            "users": progress.get("users", []),
-            "scan_started": progress.get("scan_started")
-        }
-
-    return {
-        "next_page": 1,
-        "users": [],
-        "scan_started": None
-    }
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        raise RuntimeError(f"Invalid or unreadable JSON file: {path}")
 
 
-def save_progress(progress):
-    temporary = PROGRESS_PATH.with_suffix(".tmp")
-
-    temporary.write_text(
-        json.dumps(progress, indent=2) + "\n",
+def save_json(path, data):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(
+        json.dumps(data, indent=2) + "\n",
         encoding="utf-8"
     )
+    temp.replace(path)
 
-    temporary.replace(PROGRESS_PATH)
+
+def load_approved_users():
+    users = []
+    seen = set()
+
+    for part in range(1, TOTAL_PARTS + 1):
+        path = Path(f"approved_users_part_{part}.txt")
+
+        if not path.is_file():
+            raise RuntimeError(f"Missing approved file: {path}")
+
+        for line in path.read_text(encoding="utf-8").splitlines():
+            login = line.strip()
+
+            if not login or login.startswith("#"):
+                continue
+
+            if login.lower() not in seen:
+                seen.add(login.lower())
+                users.append(login)
+
+    return users
 
 
-def load_history():
-    if HISTORY_PATH.exists():
-        return json.loads(
-            HISTORY_PATH.read_text(encoding="utf-8")
+def get_existing_following():
+    existing = set()
+    page = 1
+
+    while True:
+        url = (
+            f"{API}/users/{USERNAME}/following"
+            f"?per_page=100&page={page}"
         )
 
-    return []
+        batch = api_request(url)
+
+        if not isinstance(batch, list):
+            raise RuntimeError("Unexpected following API response.")
+
+        for user in batch:
+            login = user.get("login")
+            if login:
+                existing.add(login.lower())
+
+        print(f"Following page {page}: {len(batch)} accounts")
+
+        if len(batch) < 100:
+            break
+
+        page += 1
+
+    return existing
 
 
-def finish_scan(users):
-    today = datetime.now(
-        timezone.utc
-    ).strftime("%Y-%m-%d")
+def follow_user(login):
+    url = f"{API}/user/following/{login}"
 
-    users = sorted(set(users), key=str.lower)
-
-    history = load_history()
-    previous = history[-1] if history else None
-
-    previous_users = (
-        set(previous.get("users", []))
-        if previous else set()
+    request = urllib.request.Request(
+        url,
+        headers=HEADERS,
+        method="PUT"
     )
 
-    new_users = sorted(
-        set(users) - previous_users,
-        key=str.lower
-    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return response.status == 204, "Follow request accepted"
 
-    removed_users = sorted(
-        previous_users - set(users),
-        key=str.lower
-    )
+    except urllib.error.HTTPError as error:
+        body = error.read().decode("utf-8", errors="replace")
+        return False, f"HTTP {error.code}: {body}"
 
-    history = [
-        item for item in history
-        if item.get("date") != today
-    ]
+    except (urllib.error.URLError, TimeoutError) as error:
+        return False, f"Network error: {error}"
 
-    history.append({
-        "date": today,
-        "count": len(users),
-        "users": users
+
+def main():
+    now = datetime.now(timezone.utc).isoformat()
+
+    progress = load_json(PROGRESS_PATH, {
+        "next_index": 0,
+        "attempted": []
     })
 
-    history = history[-365:]
+    approved = load_approved_users()
+    existing = get_existing_following()
 
-    HISTORY_PATH.write_text(
-        json.dumps(history, indent=2) + "\n",
-        encoding="utf-8"
-    )
+    attempted = set(progress.get("attempted", []))
+    start = int(progress.get("next_index", 0))
+
+    successful = []
+    skipped = []
+    failed = []
+
+    processed = 0
+    index = start
+
+    print("APPROVED USER FOLLOWING")
+    print(f"Approved accounts: {len(approved)}")
+    print(f"Already following: {len(existing)}")
+    print(f"Starting index: {start}")
+
+    while index < len(approved) and processed < MAX_USERS_PER_RUN:
+        login = approved[index]
+        index += 1
+
+        if login.lower() == USERNAME.lower():
+            skipped.append(login)
+            continue
+
+        if login.lower() in existing:
+            skipped.append(login)
+            continue
+
+        if login.lower() in attempted:
+            skipped.append(login)
+            continue
+
+        ok, message = follow_user(login)
+        processed += 1
+
+        if ok:
+            successful.append(login)
+            existing.add(login.lower())
+            attempted.add(login.lower())
+            print(f"FOLLOWED: {login}")
+        else:
+            failed.append((login, message))
+            print(f"FAILED: {login}: {message}")
+
+        time.sleep(1)
+
+    # Reset the candidate index after one complete pass.
+    complete = index >= len(approved)
+    if complete:
+        index = 0
+        attempted.clear()
+
+    save_json(PROGRESS_PATH, {
+        "next_index": index,
+        "attempted": sorted(attempted),
+        "updated_at": now
+    })
+
+    # Verify the actual Following list after processing.
+    final_following = get_existing_following()
+
+    history = load_json(HISTORY_PATH, [])
+    if not isinstance(history, list):
+        history = []
+
+    history.append({
+        "timestamp": now,
+        "following_count": len(final_following),
+        "successful_this_run": len(successful)
+    })
+
+    save_json(HISTORY_PATH, history[-365:])
 
     report = [
         "# GitHub Following Report",
         "",
         f"Account: {USERNAME}",
-        f"Date UTC: {today}",
-        f"Following now: {len(users)}",
-        f"New following: {len(new_users)}",
-        f"Removed following: {len(removed_users)}",
+        f"Date UTC: {now}",
+        f"Following count: {len(final_following)}",
+        f"Successful follows this run: {len(successful)}",
+        f"Skipped: {len(skipped)}",
+        f"Failed: {len(failed)}",
+        f"Next candidate index: {index}",
         "",
-        "## Newly followed",
-        *[f"- {u}" for u in new_users],
+        "## Successful follows",
+        *[f"- {u}" for u in successful],
         "",
-        "## Removed from following",
-        *[f"- {u}" for u in removed_users],
+        "## Skipped",
+        *[f"- {u}" for u in skipped],
         "",
-        "## Current following",
-        *[f"- {u}" for u in users]
+        "## Failed",
+        *[f"- {u}: {reason}" for u, reason in failed]
     ]
 
     REPORT_PATH.write_text(
@@ -160,89 +253,11 @@ def finish_scan(users):
         encoding="utf-8"
     )
 
-    print("FOLLOWING SCAN COMPLETED")
-    print(f"Following now: {len(users)}")
-    print(f"New following: {len(new_users)}")
-    print(f"Removed following: {len(removed_users)}")
-
-
-def main():
-    progress = load_progress()
-
-    page = progress["next_page"]
-    users = set(progress["users"])
-
-    if not progress["scan_started"]:
-        progress["scan_started"] = (
-            datetime.now(timezone.utc).isoformat()
-        )
-
-    pages_processed = 0
-    scan_complete = False
-
-    print("CONTINUOUS FOLLOWING TRACKER")
-    print(f"Starting page: {page}")
-    print(f"Previously collected: {len(users)}")
-
-    while pages_processed < MAX_PAGES_PER_RUN:
-
-        url = (
-            f"{API}/users/{USERNAME}/following"
-            f"?per_page={PER_PAGE}&page={page}"
-        )
-
-        print(f"Requesting page: {page}")
-
-        batch = get_json(url)
-
-        if not isinstance(batch, list):
-            raise RuntimeError("Unexpected API response.")
-
-        if not batch:
-            scan_complete = True
-            break
-
-        for user in batch:
-            login = user.get("login")
-            if login:
-                users.add(login)
-
-        print(f"Accounts on page: {len(batch)}")
-        print(f"Total collected: {len(users)}")
-
-        pages_processed += 1
-
-        page += 1
-
-        if len(batch) < PER_PAGE:
-            scan_complete = True
-            break
-
-    if scan_complete:
-
-        finish_scan(users)
-
-        save_progress({
-            "next_page": 1,
-            "users": [],
-            "scan_started": None
-        })
-
-        print("Complete scan finished.")
-
-    else:
-
-        progress["next_page"] = page
-        progress["users"] = sorted(
-            users,
-            key=str.lower
-        )
-
-        save_progress(progress)
-
-        print("Progress saved.")
-        print(f"Next page: {page}")
-        print(f"Collected accounts: {len(users)}")
+    print("\nFOLLOWING RUN COMPLETED")
+    print(f"Successful: {len(successful)}")
+    print(f"Skipped: {len(skipped)}")
+    print(f"Failed: {len(failed)}")
+    print(f"Actual Following count: {len(final_following)}")
 
 
 if __name__ == "__main__":

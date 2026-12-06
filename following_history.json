@@ -669,5 +669,10 @@
     "timestamp": "2026-12-05T01:31:41.678796+00:00",
     "following_count": 928,
     "successful_this_run": 55
+  },
+  {
+    "timestamp": "2026-12-06T00:46:14.786698+00:00",
+    "following_count": 968,
+    "successful_this_run": 42
   }
 ]

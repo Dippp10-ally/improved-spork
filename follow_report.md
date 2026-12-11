@@ -1,115 +1,115 @@
 # GitHub Following Report
 
 Account: Dippp10-ally
-Date UTC: 2026-12-10T08:02:55.490909+00:00
-Following count: 1160
-Successful follows this run: 61
+Date UTC: 2026-12-11T09:34:45.230026+00:00
+Following count: 1238
+Successful follows this run: 78
 Skipped: 0
-Failed: 39
-Next candidate index: 1181
+Failed: 22
+Next candidate index: 1281
 
 ## Successful follows
-- AaravAgrawal17
-- AaravButani
-- AaravCxY
-- AaravJuneja
-- AaravPilania
-- AaravShukla-Codes
-- Aaravbuilds
-- AareRenuShri
-- Aarfdark
-- Aarif09
-- AarinK
-- Aarion-exe
-- AaritMittal
-- Aarjeet-1
-- Aarohi1331
-- Aaron-Burr-Web
-- Aaron-Fan0306
-- Aaron-Pang
-- Aaron-TangCode
-- Aaron2516
-- Aaron428
-- AaronAYYuan
-- AaronAgius
-- AaronBHZ
-- AaronBame
-- AaronBeaven
-- AaronCL
-- AaronCaoZJ
-- AaronCarr
-- AaronDevGame
-- AaronDreyer
-- AaronHuangQichen
-- AaronKoshy
-- AaronLWilliams
-- AaronLiu666
-- AaronNLalinde
-- AaronNjoo
-- AaronOnosala
-- AaronOpenclaw
-- AaronPerk
-- AaronPt
-- AaronRWCortez
-- AaronRamawad
-- AaronS
-- AaronS28
-- AaronScruggs
-- AaronSloman
-- AaronSprakties
-- AaronStudio
-- AaronThung46
-- AaronVancel
-- AaronWebster
-- AaronZFrank
-- Aarondon
-- Aaronfranzen
-- Aaronsantos
-- Aaronsharpe
-- Aaronsi
-- Aarsand
-- AarshBatra
-- Aarshj
+- Aarthy63
+- Aarti1212
+- Aartie
+- AartikaParmar
+- Aartvarkcanuck
+- AarushMaurya
+- AarushiSharma9
+- AarushiSingh09
+- Aarvinn
+- Aary98
+- Aarya-S
+- Aarya0401
+- Aarya34
+- AaryaNaik321
+- AaryaOcha
+- Aaryan-9
+- Aaryan-Nandan
+- Aaryan17dotcom
+- Aaryan8888
+- AaryanChaudhari
+- AaryanJ
+- AaryanPillai
+- AaryanVegda-3106
+- Aaryank123
+- Aaryanvyas
+- Aaryon
+- Aarza
+- Aas
+- Aashi2000
+- Aashi2507
+- AashirBhusal
+- Aashish595
+- AashishC1727
+- AashishG01
+- Aashishkumar-07
+- Aashishparajuli
+- Aashleshaparab
+- Aashraya
+- Aashu-001
+- Aashutosh8962
+- Aasifpatel
+- Aasrith26
+- Aastha-Arora
+- AasthaNandekar
+- Aasthanikhare29
+- Aathav72
+- Aathidhan
+- Aathish2007
+- Aatik8
+- Aatman09
+- Aauron
+- AavaniAavani
+- Aavash47
+- Aaxper
+- Aayan-Inamdar-81
+- Aayan5911
+- Aaydan
+- Aayou
+- Aayukarn
+- Aayuparm
+- Aayush-2219
+- Aayush1125
+- Aayush225263
+- Aayush7200
+- Aayush8958
+- Aayush99Sharma
+- AayushBuilds-codes
+- AayushChiniwalla
+- AayushJain31
+- AayushKoora
+- AayushRathi
+- AayushSinhBhadoriya
+- AayushhxD
+- Aayushi-J
+- Aayushivyas
+- Aayushjain1
+- Aayushkapoor04
+- Aayushprasad000
 
 ## Skipped
 
 ## Failed
-- Aarav23220: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaravG3015: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaravdudu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aardvark223: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aardvarktesting: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AarishNinja: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AarocaRoi: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron-Mann: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron.Shukert: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron.greenspan: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron.qc: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron00526: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron3dsellers: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron4theWin: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronAmarache: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronBuma.com: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronClayBurns: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronDeckerTheBassPlayer: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronJonesMagic: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronMagid: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronMcG95_: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronMisspelling: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronPalabyab: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronRossPowell: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronSNagy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronSteitz: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron_K123: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaron_ou: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaronatShared: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AaroneVV: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronevo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarongoodmanstudios: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronk405: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronpain: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronperry21: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronpls2: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronv2e99: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaronzhang0716: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarshyboy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aarsklem6: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aarthi.S: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aarthur31: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aartithawrani: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aartjewelry: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aartuditu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aarush1985: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aarush678: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aaryan_Reddy_P: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aas425: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aashishkomal: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aashni75: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aashrithvibhu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aashu3360: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aathi682: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AathreyaK: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AatirChaudhry: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aavyan-choudhary: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aayan676767: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aayauwu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AayushVatre1803: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aayushi_15: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}

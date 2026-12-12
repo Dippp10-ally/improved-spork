@@ -1,115 +1,115 @@
 # GitHub Following Report
 
 Account: Dippp10-ally
-Date UTC: 2026-12-11T09:34:45.230026+00:00
-Following count: 1238
-Successful follows this run: 78
+Date UTC: 2026-12-12T10:00:13.606512+00:00
+Following count: 1290
+Successful follows this run: 53
 Skipped: 0
-Failed: 22
-Next candidate index: 1281
+Failed: 47
+Next candidate index: 1381
 
 ## Successful follows
-- Aarthy63
-- Aarti1212
-- Aartie
-- AartikaParmar
-- Aartvarkcanuck
-- AarushMaurya
-- AarushiSharma9
-- AarushiSingh09
-- Aarvinn
-- Aary98
-- Aarya-S
-- Aarya0401
-- Aarya34
-- AaryaNaik321
-- AaryaOcha
-- Aaryan-9
-- Aaryan-Nandan
-- Aaryan17dotcom
-- Aaryan8888
-- AaryanChaudhari
-- AaryanJ
-- AaryanPillai
-- AaryanVegda-3106
-- Aaryank123
-- Aaryanvyas
-- Aaryon
-- Aarza
-- Aas
-- Aashi2000
-- Aashi2507
-- AashirBhusal
-- Aashish595
-- AashishC1727
-- AashishG01
-- Aashishkumar-07
-- Aashishparajuli
-- Aashleshaparab
-- Aashraya
-- Aashu-001
-- Aashutosh8962
-- Aasifpatel
-- Aasrith26
-- Aastha-Arora
-- AasthaNandekar
-- Aasthanikhare29
-- Aathav72
-- Aathidhan
-- Aathish2007
-- Aatik8
-- Aatman09
-- Aauron
-- AavaniAavani
-- Aavash47
-- Aaxper
-- Aayan-Inamdar-81
-- Aayan5911
-- Aaydan
-- Aayou
-- Aayukarn
-- Aayuparm
-- Aayush-2219
-- Aayush1125
-- Aayush225263
-- Aayush7200
-- Aayush8958
-- Aayush99Sharma
-- AayushBuilds-codes
-- AayushChiniwalla
-- AayushJain31
-- AayushKoora
-- AayushRathi
-- AayushSinhBhadoriya
-- AayushhxD
-- Aayushi-J
-- Aayushivyas
-- Aayushjain1
-- Aayushkapoor04
-- Aayushprasad000
+- Aayushshahi
+- Aazalyia
+- Ab-Rehman-18
+- Ab-khamis
+- Ab5oluteG
+- AbHiShEk4003
+- AbVini
+- AbaProgramm
+- Abaab
+- Abaanyuh
+- Ababacar22
+- Abacination
+- Abaciu
+- Abaddon89
+- Abahchevy
+- Abai88
+- AbakanDev
+- AbanKeot
+- Abangl
+- AbanikantDas
+- AbanoubNassem1D
+- Abarna-k08
+- Abasshussein
+- AbatyaLEX
+- Abbamember
+- Abbas1010
+- Abbas87
+- AbbassiTarek
+- AbbatKepa
+- Abbaya
+- Abbe91
+- Abbechabben
+- Abbence
+- Abbhhhii
+- Abbkey
+- Abblix
+- AbbosGenAI
+- Abbossbek
+- AbbottBai
+- Abby-Mirsky
+- Abby-hsu
+- Abby-min
+- Abby0316
+- Abby1204
+- Abby827
+- AbbyIsHere
+- AbbyLuna
+- AbbyParo
+- Abc123911
+- AbcBrito
+- AbcUser123
+- Abcdefg666
+- Abcod98
 
 ## Skipped
 
 ## Failed
-- Aarsklem6: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarthi.S: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarthur31: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aartithawrani: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aartjewelry: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aartuditu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarush1985: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aarush678: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aaryan_Reddy_P: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aas425: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aashishkomal: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aashni75: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aashrithvibhu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aashu3360: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aathi682: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AathreyaK: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AatirChaudhry: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aavyan-choudhary: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aayan676767: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aayauwu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AayushVatre1803: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aayushi_15: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aazonjamilla: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Ab0dul: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbabakirovN: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abacus-Abacus: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbadanadsAdmin: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abadance: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbaddonRean.1: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abaidsardar: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbakaConseilRH: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abalacachu: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abalone3: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abanchess01: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abandon_Planet: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abaqhurama: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abas.sh: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abaymbaa: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbaSrour: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbalyst: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbasnathem: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbatyAA: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbbbbyyyyy.1: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abberent: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbeyAlan2010: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbeyBattle: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbeyPubNYC: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbeyRamsay: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbeyTheatreStA: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbi.scheall: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbiSummers: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbieZehScout: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbiegail_Black: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbody8002: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbowaffen: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abby0576: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbyLooveeLyU: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbyMMM: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbyMee: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbyRomo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbySalvino: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbySniker: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbbyWallace: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abby_The_Rabbi: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abby_Wolfe19: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbykrissinger: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbysabloff: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abbyyg37: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abcynthium: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}

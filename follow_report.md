@@ -1,115 +1,115 @@
 # GitHub Following Report
 
 Account: Dippp10-ally
-Date UTC: 2026-12-13T07:52:00.017427+00:00
-Following count: 1365
-Successful follows this run: 76
+Date UTC: 2026-12-14T08:29:44.852264+00:00
+Following count: 1442
+Successful follows this run: 78
 Skipped: 0
-Failed: 24
-Next candidate index: 1481
+Failed: 22
+Next candidate index: 1581
 
 ## Successful follows
-- Abd1shka
-- AbdAlrahimZakaria
-- AbdUlsalam-Al-Jaashni
-- Abdalla2024
-- Abdallah-farag27
-- Abdallah26J
-- AbdallahAlahmed
-- AbdallahElmallah
-- AbdallahGazal
-- AbdallahZSh
-- Abdallasala
-- Abdallasherif
-- Abdallh1583
-- Abdalmajeed-96
-- Abdalrahman7401
-- Abday
-- Abddo-P10
-- Abde1rahman1
-- Abdeck
-- AbdeelTliji
-- Abdel-13
-- Abdel-ndroid
-- Abdel11111
-- Abdel504
-- AbdelNawasreh
-- AbdelRahman-Waheed510
-- AbdelRzk
-- Abdelaliii
-- Abdelazyz
-- AbdelbassitAb
-- Abdeldjalil-bch
-- Abdelgany2010
-- AbdelghaffarAbouelghait
-- AbdelilahJbr
-- Abdelkader-9
-- AbdellahSbh
-- Abdellahe12
-- Abdelmaoula
-- Abdelmonaime
-- Abdelmonem-Adel
-- Abdelrahman-004
-- Abdelrahman-2222
-- Abdelrahman-Mohamed-M
-- Abdelrahman-m-elshahed
-- Abdelrahman2013
-- Abdelrahman207muhamed
-- Abdelrahman302
-- AbdelrahmanAhmed301
-- AbdelrahmanAlabadla
-- AbdelrahmanBayoumi
-- AbdelrahmanElgohary
-- AbdelrahmanMurad
-- AbdelrahmanOsamaAhmed
-- AbdelrahmanSiam
-- Abdelrahmankh171
-- Abdelrahmannassar10
-- AbdelrhmanSalahMoghazy
-- Abdelrohman-Mousa
-- Abdelsatar-Elhamaky
-- Abdeltifdrarez
-- Abdelwahab66
-- Abder007
-- Abderrahim12564
-- Abderrahman44
-- AbderraoufKhedidji
-- AbderrazekG
-- AbdessadekDev
-- AbdessamadAbouz
-- Abdi-bedel
-- AbdiNigussie
-- Abdiaziz99-cyper
-- Abdiep
-- Abdifitaah124
-- AbdifitahW
-- Abdijabaarjippo2929
-- Abdikadir01
+- AbdiladifO
+- AbdillahRajab
+- Abdim9
+- Abdiwahid-gedi
+- AbdllahAtef
+- Abdmujeeb
+- Abdo-Elbassel
+- Abdo-Lab
+- Abdo124
+- Abdo652009
+- Abdo89
+- Abdo90
+- AbdoAljallad
+- AbdoEbid
+- AbdoFathi
+- AbdoWahba
+- Abdoalballat
+- AbdoooNE
+- Abdou1506
+- AbdouTharwat
+- Abdoul1010
+- Abdoul6Aziz
+- AbdoulKader03
+- AbdoulayeDiop
+- AbdoulayeXYZ
+- AbdoulhakimAI
+- Abdowinner22
+- Abdr145
+- Abdtenchassi
+- Abdu1964
+- Abdu2022
+- Abdualrhman
+- AbdualrhmanGhazi
+- Abdubakiyev
+- Abdubidopsis
+- Abdudochex
+- Abdufattohov02
+- Abdukohir
+- Abdul-Ahad3
+- Abdul-Albaz
+- Abdul-Kalam87
+- Abdul-Moiz-AA
+- Abdul-Muqadim2000
+- Abdul-Rehman88
+- Abdul-Wahab1010
+- Abdul0012
+- AbdulALWasI
+- AbdulBasit11444
+- AbdulHanan379
+- AbdulJ1
+- AbdulKhaliq-Tech
+- AbdulMoeed63
+- AbdulMueed013
+- AbdulMusa098765
+- AbdulNafay8102004
+- AbdulRafay328
+- AbdulRahmanMukhlis-newbie
+- AbdulRasik21
+- AbdulRehman-18
+- AbdulSahraye
+- AbdulSathar7861
+- AbdulZiaa
+- Abdula3469
+- Abdulahad-Asim
+- Abdulart80
+- Abdulaziz-445460267
+- AbdulazizAlluqmani
+- AbdulazizRashdi06
+- Abdulerhman
+- AbdulfattahIbrahim
+- AbdulhadiLab
+- Abdulhaye
+- Abduljavad
+- AbdullaHMAljazy
+- AbdullaSami
+- Abdullaazimovs
+- Abdullah-Al-Numan
+- Abdullah-Alhariri
 
 ## Skipped
 
 ## Failed
-- AbdHo53: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abd_alrahman_elhabashy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdallah.Fialah: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdallah_Mohamed55: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdallah_Nagah_Mohamed: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdallahassem0013: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbdalrhmanSaif: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdamalek: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abde-alrhman12: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbdelAlfahham: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdel_Abbo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelbary1972: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbdelghaniMo20: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelhadi.: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelmaoo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelmgeid-: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelrahaman8657: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelrahman2590: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelrahman_9: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdelzaheribrahim: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbderrahmanKM: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbdesselamB1808: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Abdiahmed1983: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AbdihafidBarqad: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdinasirdc: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdioul: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdiqaniy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdirahiiim0: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdo-ahmed-200: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdo20038: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdo_am: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdollah_ghanbari: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdouAbarchiAboubacar: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdouTH3: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdu-Code10: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdubofficial: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdul-RazakHikima: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulElahGwaith: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulKalam466: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulQadir26ck: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulRahim746: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulaTheArab: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdulai.2: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AbdulkadirCast: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdulkadirone: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Abdulla_Alhashmi: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}

@@ -1,115 +1,115 @@
 # GitHub Following Report
 
 Account: Dippp10-ally
-Date UTC: 2026-12-22T23:39:29.696576+00:00
-Following count: 2011
-Successful follows this run: 46
+Date UTC: 2026-12-23T23:38:47.169738+00:00
+Following count: 2045
+Successful follows this run: 38
 Skipped: 0
-Failed: 54
-Next candidate index: 2481
+Failed: 62
+Next candidate index: 2581
 
 ## Successful follows
-- Aceboy76
-- Acecool
-- Aceexe
-- Aceilies
-- Acelarin32
-- AceoJack
-- Acerero
-- AcertosOnline
-- Aces1012
-- AceyT
-- AcezukyRockon
-- AchBen01
-- Achalp
-- Achapp
-- Achar007
-- Acharf
-- AcharyaSumeet
-- AchievingDreamsMN
-- Achilex
-- AchilleHuet
-- AchilledupYSJ
-- Achimoto
-- Achindra
-- Achintyaarya
-- Achisa
-- Achmadfauziiii
-- Achmadsodikin
-- Achnito
-- Achoop
-- Achose
-- Achouba-123
-- Achraf-Kaou
-- Achraf7
-- Achrafgotstupidideas
-- Achref2004
-- AchrefHadded
-- AchroDev
-- Achse
-- Achter
-- Achu-24
-- Achuthan-ar
-- Achyuta
-- AcidHD
-- AcidLeha
-- Aciddiz
-- AcideTI
+- Aciles98
+- Acinco
+- Ackerman88
+- AcklenAvenue
+- Acmajor
+- Acnathon
+- Acnologia
+- Aco-Lone
+- Acomic
+- Acoppola
+- Acorath
+- Acordadinho
+- AcornKing
+- Acornyx
+- Acoustic-Resonance
+- Acproject
+- AcrobatAHA
+- Acrobata12
+- Acronikos
+- Across
+- Acroya-B-V
+- Acrozza
+- AcsestechVikram
+- ActArena
+- ActWarning
+- ActionJackson35
+- ActionWhitewaterAdventures
+- ActionZachson
+- Activate1996
+- Activation
+- ActiveAlarm
+- ActiveShield
+- Activemailjp
+- Activerob
+- ActivistGrid
+- Actual-Reality
+- ActuallyMsteriX
+- ActuallySome1
 
 ## Skipped
 
 ## Failed
-- Aceasero: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aceashi: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aceatay67: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acecryptor: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acedece101: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aceface43: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acekid08: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acemics: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcerPhoon: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcerPseudoplatanus: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aceriax: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acerocks1995: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aces1976: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcesAuthentics: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcesTheMagician: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acescapades: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acescootly: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aceselma: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acesone12: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acforthewin: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achakava: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchalVinod: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achaner21: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acharnay: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcheUnderscore_: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcheiverSana: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achen-h: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acher7773: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achgut_Pogo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achi_kyw: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchievementCenters: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchievementTrap: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achievethis: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchievinPlebian: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchilleMascia: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchilleTristram: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achilles-Opinion: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achilles1490: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchillesLPR_: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchillesLSisGood: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchillesSonofTragedy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achilless08: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchilliesBoot: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achizzel: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchmedBinAli: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achraf-xo: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchtSegel: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AchtungBaby2012: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achurchlesstropic: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Achurkov: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AciD_DotA: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcidSnowflake: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AcidVermilion: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Acid_Baron: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcidicCoffee: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acidilex: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acilladon: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acinomer: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Ackanunu1: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Ackerman302: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Ackman016: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acknaught: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acmeist0815: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acn1979: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcnhFrancais: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcnhVente: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aco6889: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Aco_boskovski67: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcoffeePls: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acolyte184: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acolyte_of_Brodin: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acommonsellsword: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acopyeditor: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcornCare: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcornMadness2: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acorntrees: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcouStyx: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acoustic-Dubstep: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acoustic-Ostrich: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcpIshaku: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcriDice: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acro_collective: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acrobat-Cable-Cam: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Acru2013: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AcrylicJester: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Actibloom: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Actingchick666: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Action6thDistIL: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionAxiom: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionBronson13: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionHenk2021: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionPashak: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionRation: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActionShock: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActivateBritain: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveChiro: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveEssex: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveIndy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveLF: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveNothing: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveRep: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveSpectator: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActiveWebGroup: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActivistLeida: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActivwelVentures: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActsOutUsernames: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActualGinger: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActualMarshalJames: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActualizedOrg: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuallyAmerican: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuallyAnEel: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuallyCato: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuallySafetyDance: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuallyTouzen: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Actuallysamsmith: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- ActuariallyRight: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}

@@ -1,115 +1,115 @@
 # GitHub Following Report
 
 Account: Dippp10-ally
-Date UTC: 2026-12-30T00:05:24.492889+00:00
-Following count: 2433
-Successful follows this run: 86
+Date UTC: 2026-12-31T00:18:58.325322+00:00
+Following count: 2494
+Successful follows this run: 61
 Skipped: 0
-Failed: 14
-Next candidate index: 3181
+Failed: 39
+Next candidate index: 3281
 
 ## Successful follows
-- Aditya-83adi
-- Aditya-Gandrakota22
-- Aditya-Jaiswal-534
-- Aditya-Medipalli
-- Aditya-Microsoft
-- Aditya-Royyy
-- Aditya-Sharma-5
-- Aditya-Tippabhotla
-- Aditya-devop
-- Aditya-kallurkar
-- Aditya-kumar121001
-- Aditya-mondal
-- Aditya-oss8
-- Aditya0711ai
-- Aditya077777
-- Aditya1000999
-- Aditya1002
-- Aditya108786
-- Aditya123-kumar
-- Aditya135
-- Aditya17721
-- Aditya1kumawat
-- Aditya2406
-- Aditya27714
-- Aditya40l
-- Aditya4125
-- Aditya6240
-- Aditya637011
-- Aditya6919
-- Aditya8317
-- Aditya8541
-- Aditya874
-- Aditya896397
-- Aditya8Prakash
-- Aditya91928
-- AdityaAmolKulkarni
-- AdityaBag
-- AdityaBhat2
-- AdityaCTRL
-- AdityaChaudhary240
-- AdityaDedhia
-- AdityaDee
-- AdityaDhongadeESDS
-- AdityaG0110
-- AdityaGorla
-- AdityaIT21
-- AdityaJandu
-- AdityaK-23
-- AdityaK1607
-- AdityaKadam32
-- AdityaKalmekh
-- AdityaKiet
-- AdityaMirajkar31
-- AdityaPratapSinghYadav
-- AdityaRaj3654
-- AdityaRajeshGadgil
-- AdityaRocks1
-- AdityaSalkar18
-- AdityaSarojaHariharakrishnan
-- AdityaShinde2000
-- AdityaShukla-28
-- AdityaSingh0001
-- AdityaSri11
-- AdityaSrivastava2424
-- AdityaStark
-- AdityaSureshPatil
-- AdityaTade26
-- AdityaTech-Pro
-- AdityaUK01
-- AdityaUpasani25214055
-- AdityaYe
-- Adityaa-Sharma
-- Adityaa0811
-- Adityab099
-- Adityadev-07
-- Adityagupta89
-- Adityakeshav
-- Adityakumar444uu
-- Adityakush07
-- Adityaladi
-- Adityam-03
-- Adityamishra2007
-- Adityapandeya
-- Aditykumari
-- AdiyamanTutunu
-- Adjac
+- Adjafatouciss
+- AdjustmentApps
+- Adlemedt2
+- Adler4819
+- Admartins
+- Admin-Abdul
+- Admin-Equitec
+- Admin-QuantumEdge
+- Admin6669
+- AdminABT
+- AdminDinastia
+- AdminEIEF
+- AdminForIinRange
+- AdminSam313
+- Adminchiks777
+- AdministrativoLPA
+- AdministratorNZ
+- Adminiuga
+- Adminxd
+- AdmirMuric
+- Admiral15
+- AdmiralCookie
+- AdmiralJamal
+- AdmiralMudkipz
+- Admiraladdict
+- Admiringtuna7
+- Admoin
+- Admsalem
+- Adn0009
+- Adnan-Jabbar
+- Adnan07870
+- Adnan1211
+- Adnan199
+- AdnanANKARALI
+- AdnanCodist
+- AdnanKhan-ak47
+- AdnanKhan1010
+- AdnanSameja
+- AdnanTIF-0064
+- Adnanansari333
+- Adnandashti
+- Adnannnnn
+- Adnanshaker
+- AdnenFarhani-AOS
+- Adniwhack
+- Adnuwe
+- AdoRosip
+- Adoginthebacket
+- Adogssky
+- AdolfoCB
+- AdolfoJavierLopez
+- Adolfogp
+- Adon6677
+- Adonai13
+- Adonais0
+- AdonalFoyle
+- Adoney
+- AdoniasBarros
+- AdonisSSY
+- Adonisdeonte
+- AdonnayBazaldua
 
 ## Skipped
 
 ## Failed
-- Aditya-Bhoyar14: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aditya-Chugh: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aditya.Mittal: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AdityaDwiaji: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AdityaGupta163: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AdityaMayya: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- AdityaPandey75: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aditya_007: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aditya_292007: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Aditya_Patel_8406: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Adityakashyapp7: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Adityanath842392: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Adityaup62: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
-- Adiyogart: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adjie664: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdjklCreations: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdjoaStore: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adjoshoke: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdlaiKowitch: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdlaiStevenson8: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdleutY: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admexpedition: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admimat: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdminPrez: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdmirableAndrea: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdmiralAtomicTV: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdmiralOfTheBlue: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admiral_F_Obvious: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admiral_Penguin: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admiralsnackbarrrr: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admiraltee: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Admiralteezy: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdmittingItAll: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adnama87: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adnan2019331095: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdnanAssi: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdnanMorina: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adnan_Nahian: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adnandidit6: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdniFatiha: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adnoeg: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdoChannel: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdoTvvFAN: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adobomatador: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adoden12: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adoga_man: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdolescenceAtItsBest: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adomieboss: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adon042002: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdonisArtunduagas: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- AdonisLeonidas: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adonisvg: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
+- Adool77: HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/users/followers#follow-a-user","status":"404"}
